@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.houssemsparkai.sparkai",
+        "sha256_cert_fingerprints": ["5B:34:51:EC:13:81:48:4E:AF:09:C4:04:6B:60:29:61:3B:41:0E:41:52:04:D5:3B:EE:22:29:66:B6:18:FC:27"]
+      }
+    }]
